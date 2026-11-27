@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # One command does everything for the final comparison. It makes its own Python environment inside this folder (first time
-# only), checks the code, runs the new 5-split pipeline on the same 240 data sets as your final run, runs it on the 10 CDC
+# only), checks the code, runs the 5-split pipeline on the same 240 data sets as the final run, runs it on the 10 CDC
 # samples, and writes results/FINAL.md. About 1 hour on 2 cores. Nothing outside this folder is touched.
 #
 #   cd into this folder, then:      caffeinate -i bash START_HERE.sh
@@ -30,4 +30,4 @@ python -m select_then_match.final cdc --reps "${CDC_REPS:-10}"
 echo "== 5/5  Report"
 python -m select_then_match.final report
 echo
-echo "DONE. Send me this file:  $(pwd)/results/FINAL.md"
+echo "DONE. The final comparison is in::  $(pwd)/results/FINAL.md"
