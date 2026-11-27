@@ -1,7 +1,7 @@
 """The final comparison: the adopted pipeline (the 5-split version, `repeats=5`) against the stored results of the final run.
 
 Nothing of the other methods is run again. The final run (seeds 6000 to 6019, 12 settings x 20 data sets) is stored in
-results/sim/*.csv (the methods written for this project) and results/package_sim.csv (the authors' FLAME and MALTS packages).
+results/sim/*.csv (the methods written for this project) and results/package_sim.csv (the public FLAME and MALTS packages).
 Here only the two corrected TIM pipelines are run again, on exactly the same 240 data sets, with the 5-split average:
 
     tim_3stage_bc_r5   screen, TIM, correction, two-half swap repeated 5 times, the 5 estimates averaged  (the adopted pipeline)
@@ -154,7 +154,7 @@ def build(simdir="results/sim", pkgcsv="results/package_sim.csv", newdir="result
              f"seeds {int(new.seed.min())} to {int(new.seed.max())}: the SAME data sets as the final run. The results of the other methods are the stored ones "
              "(they were not run again); only the two 5-split TIM rows are new. Error = estimate minus the true effect on ALL treated people. "
              "`dml` fits one constant effect, which differs from the effect on the treated in the continuous settings (by about 0.3), so part of its error "
-             "is a different target. FLAME and MALTS are the authors' packages at their default settings.\n"]
+             "is a different target. FLAME and MALTS are the public packages dame-flame and pymalts2 at their default settings.\n"]
     rows = []
     for m in sorted(set(TEN) | set(TEN_R5), key=lambda m: (r_new.get(m, 99), r_old.get(m, 99))):
         rows.append({"method": NAMES.get(m, m), "average RMSE rank, the ten of the final run": r_old.get(m, np.nan),
