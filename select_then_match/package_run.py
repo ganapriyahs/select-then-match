@@ -1,4 +1,4 @@
-"""Run the authors' FLAME and MALTS packages on the same data as the main study (package_check.py must already work).
+"""Run the public FLAME and MALTS packages on the same data as the main study (package_check.py must already work).
 
     python -m select_then_match.package_run sim --workers 4      # 12 settings x 20 repeats, seeds 6000-6019: FLAME and MALTS
     python -m select_then_match.package_run cdc --workers 4      # the 10 CDC samples of 4,000 people: FLAME only
