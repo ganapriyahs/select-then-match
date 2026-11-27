@@ -1,6 +1,6 @@
 # Final comparison: the adopted pipeline against the other methods
 
-12 simulated settings, 20 data sets each, seeds 6000 to 6019: the SAME data sets as the final run. The results of the other methods are the stored ones (they were not run again); only the two 5-split TIM rows are new. Error = estimate minus the true effect on ALL treated people. `dml` fits one constant effect, which differs from the effect on the treated in the continuous settings (by about 0.3), so part of its error is a different target. FLAME and MALTS are the authors' packages at their default settings.
+12 simulated settings, 20 data sets each, seeds 6000 to 6019: the SAME data sets as the final run. The results of the other methods are the stored ones (they were not run again); only the two 5-split TIM rows are new. Error = estimate minus the true effect on ALL treated people. `dml` fits one constant effect, which differs from the effect on the treated in the continuous settings (by about 0.3), so part of its error is a different target. FLAME and MALTS are the public packages dame-flame and pymalts2 at their default settings
 
 ## Average rank (1 = lowest RMSE in a setting, averaged over 12 settings)
 
